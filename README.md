@@ -8,8 +8,8 @@ I'm transitioning into robotics engineering — simulation-first.
 
 ## Projects
 
-- [webots-maze-navigation](https://github.com/joseluizmarizpeixoto/webots-maze-navigation) (active): a maze-solving mobile robot in the Webots simulator — project 1 of my 5-project, 10-min/day robotics roadmap (Python, odometry, honest metrics).
+- [webots-maze-navigation](https://github.com/joseluizmarizpeixoto/webots-maze-navigation) (active): a mobile robot that solves mazes in the Webots simulator, in Python.
 
 ## Interests
 
-Robotics, computer vision, drones, chess and reading.
+Robotics, computer vision, drones, animes and Tolkien.
